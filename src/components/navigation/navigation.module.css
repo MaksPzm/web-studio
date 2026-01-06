@@ -1,0 +1,18 @@
+.navigation {
+    display: flex;
+    gap: 20px;
+}
+
+.navigation__link {
+    font-size: 14px;
+    color: rgb(142, 142, 146);
+}
+
+.navigation__link_active,
+ .navigation__link:hover {
+    color: black;
+}
+
+.navigation__link_active {
+    pointer-events: none;
+}
